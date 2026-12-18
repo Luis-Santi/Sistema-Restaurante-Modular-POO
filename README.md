@@ -13,7 +13,7 @@ El sistema permite registrar productos del menú (platos, bebidas y postres), re
 
 ## Estructura del proyecto
 ```text
-Tarea Semana 4/
+Sistema-Restaurante-Modular-POO/
 ├── restaurante_app/
 │   ├── modelos/
 │   │   ├── producto.py
